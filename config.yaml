@@ -1,0 +1,5 @@
+ALLOWED_EXTENSIONS: 
+  - png 
+  - jpg
+  - jpeg
+COMPRESS_PERCENT: 50
